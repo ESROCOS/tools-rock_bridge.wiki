@@ -29,6 +29,6 @@ To understand the process easyly there is some files/folders in tools/rock_bridg
 3. Re-build your TASTE model:
  - Tutorial: `cd ~/Desktop/rock_bridge_tutorial/taste_clean; ./build-script.sh`
 4. Now, you have created (and installed) a Rock orogen task that initialize the taste model and ports are connected to its interfaces.
- - Tutorial: `cd ~/Desktop/rock_bridge_tutorial/scripts; ruby SimCamera-Taste.rb`
+ - Tutorial: Test it! `cd ~/Desktop/rock_bridge_tutorial/scripts; ruby SimCamera-Taste.rb`
 
 
