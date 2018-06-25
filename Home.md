@@ -5,7 +5,7 @@ Having loaded the environment variables of ESROCOS:
 From the main directory, run amake and the executable will be installed.
 
 ## Usage:
-To understand the process easyly there is some files/folders in tools/rock_bridge/test, copy the content of this folder to (for example) ~/Desktop/rock_bridge_tutorial to avoid overwriting original files):
+To understand the process easyly there are some files/folders in tools/rock_bridge/test, copy the content of this folder to (for example) ~/Desktop/rock_bridge_tutorial to avoid overwriting original files):
 
 
 `cp -R ~/esrocos_workspace/tools/rock_bridge/test/ ~/Desktop/rock_bridge_tutorial/`
