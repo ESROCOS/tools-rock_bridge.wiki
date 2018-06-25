@@ -16,7 +16,7 @@ To understand the process easyly there is some files/folders in tools/rock_bridg
  - One function will be the bridge (PI->output_port and RI->input_port)
  - One parameter per interface (this will be checked anyways)
  - In deployment view bind the bridge function (and others you want) to a x86.linux_dll partition.
- - Compile your model.
+ - Build your model.
  - Tutorial: `cd ~/Desktop/rock_bridge_tutorial/taste_clean; ./build-script.sh`
 2. Run create_rock_bridge script (no matter where):
  - 1st param: absolute path to your taste model skeletons.
@@ -26,7 +26,7 @@ To understand the process easyly there is some files/folders in tools/rock_bridg
  - Check [INFO] or [ERROR] messages during the process.
  - Tutorial: `cd ~/Desktop/rock_bridge_tutorial; create_rock_bridge ~/Desktop/rock_bridge_tutorial/taste_clean camera_rock_bridge     ~/Desktop/rock_bridge_tutorial/taste_clean/binary.c/iv.py ~/Desktop/rock_bridge_tutorial/taste_clean/binary.c/binaries/x86_partition.so` (and answer some easy questions)
 
-3. Re-compile your TASTE model:
+3. Re-build your TASTE model:
  - Tutorial: `cd ~/Desktop/rock_bridge_tutorial/taste_clean; ./build-script.sh`
 4. Now, you have created (and installed) a Rock orogen task that initialize the taste model and ports are connected to its interfaces.
  - Tutorial: `cd ~/Desktop/rock_bridge_tutorial/scripts; ruby SimCamera-Taste.rb`
