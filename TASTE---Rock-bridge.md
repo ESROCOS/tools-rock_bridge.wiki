@@ -24,7 +24,7 @@ To understand the process easyly there is some files/folders in tools/rock_bridg
  - 3rd param: absolute path to iv.py (usually absolute-path-taste-model/binary.c/iv.py)
  - 4th param: absolute path to shared-library.so (usually absolute-path-taste-model/binary.c/binaries/x86_linux.so)
  - Check [INFO] or [ERROR] messages during the process.
- - Tutorial: `cd ~/Desktop/rock_bridge_tutorial; create_rock_bridge ~/Desktop/rock_bridge_tutorial/taste_clean camera_rock_bridge     ~/Desktop/rock_bridge_tutorial/taste_clean/binary.c/iv.py ~/Desktop/rock_bridge_tutorial/taste_clean/binary.c/binaries/x86_partition.so` (and asnwer some easy questions)
+ - Tutorial: `cd ~/Desktop/rock_bridge_tutorial; create_rock_bridge ~/Desktop/rock_bridge_tutorial/taste_clean camera_rock_bridge     ~/Desktop/rock_bridge_tutorial/taste_clean/binary.c/iv.py ~/Desktop/rock_bridge_tutorial/taste_clean/binary.c/binaries/x86_partition.so` (and answer some easy questions)
 
 3. Re-compile your TASTE model:
  - Tutorial: `cd ~/Desktop/rock_bridge_tutorial/taste_clean; ./build-script.sh`
